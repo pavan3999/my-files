@@ -1,54 +1,54 @@
 /data/adb:
 total 7733
-drwx------ 20 root   root      3452 2026-12-10 05:52 .
-drwxrwx--x 61 system system    4096 2026-12-10 05:52 ..
+drwx------ 20 root   root      3452 2026-12-10 07:08 .
+drwxrwx--x 61 system system    4096 2026-12-10 06:51 ..
 drwxr-xr-x  2 root   root      3452 2026-12-04 19:07 boot-completed.d
-drwx------  3 root   root      3452 2026-12-10 05:52 brene
-drwx------  4 root   root      3452 2026-12-10 05:52 duck-device-faker
+drwx------  3 root   root      3452 2026-12-10 06:51 brene
+drwx------  3 root   root      3452 2026-12-10 06:51 duck-device-faker
 drwx------  3 root   root      3452 2026-12-10 03:40 duck-toolbox
-drwx------  2 root   root      3452 2026-12-10 05:55 fgetpriority
-drwx------ 13 root   root      3452 2026-12-10 05:52 ksu
--rwxr-xr-x  1 root   root   7819088 2026-12-10 05:48 ksud
-drwx------  6 root   root      3452 2026-12-10 05:52 lspd
-drwxr-xr-x 18 root   root      3452 1971-12-14 22:29 modules
-drwx------  2 root   root      3452 1971-12-14 22:29 modules_update
-drwxrwxrwx  2 root   root      3452 2026-12-10 05:52 nomount
--rw-------  1 root   root       301 2026-12-10 04:57 pif.prop
-drwx------  2 root   root      3452 1971-12-14 23:01 play-integrity
+drwx------  2 root   root      3452 2026-12-10 06:56 fgetpriority
+drwx------ 13 root   root      3452 2026-12-10 06:51 ksu
+-rwxr-xr-x  1 root   root   7819088 2026-12-10 06:52 ksud
+drwx------  6 root   root      3452 2026-12-10 06:51 lspd
+drwxr-xr-x 18 root   root      3452 1971-12-14 23:44 modules
+drwx------  2 root   root      3452 1971-12-14 23:44 modules_update
+drwxrwxrwx  2 root   root      3452 2026-12-10 06:51 nomount
+-rw-------  1 root   root       301 2026-12-10 07:15 pif.prop
+drwx------  2 root   root      3452 1971-12-15 00:00 play-integrity
 drwx------  7 root   root      3452 2026-12-04 20:14 plugins
-dr-xr-xr-x  2 root   root      3452 2026-12-10 05:52 rezygisk
+dr-xr-xr-x  2 root   root      3452 2026-12-10 06:50 rezygisk
 drwx------  4 root   root      3452 2026-12-05 18:16 rhizome
--rw-r--r--  1 root   root         0 2026-12-10 05:52 rkp_mfr_auto.cam_auto
--rw-------  1 root   root        18 2026-12-10 05:51 rkp_mfr_auto.cross
--rw-r--r--  1 root   root         7 1971-12-14 23:01 rkp_mfr_auto.mfr
--rw-r--r--  1 root   root         6 2026-12-10 05:51 rkp_mfr_auto.mode
--rw-r--r--  1 root   root         9 1971-12-14 23:01 rkp_mfr_auto.real_mfr
--rw-------  1 root   root      1083 2026-12-10 05:51 rkp_mfr_auto.update_cache.json
-drwx------  2 root   root      3452 2026-12-10 05:51 rkp_mfr_auto_backup
+-rw-r--r--  1 root   root         0 2026-12-10 07:07 rkp_mfr_auto.cam_auto
+-rw-------  1 root   root        18 2026-12-10 07:08 rkp_mfr_auto.cross
+-rw-r--r--  1 root   root         7 1971-12-15 00:00 rkp_mfr_auto.mfr
+-rw-r--r--  1 root   root         6 2026-12-10 07:07 rkp_mfr_auto.mode
+-rw-r--r--  1 root   root         7 2026-12-10 06:59 rkp_mfr_auto.mode_migrated
+-rw-r--r--  1 root   root         8 2026-12-10 06:59 rkp_mfr_auto.real_mfr
+drwx------  2 root   root      3452 2026-12-10 07:11 rkp_mfr_auto_backup
 drwxr-xr-x  2 root   root      3452 2026-12-04 19:07 service.d
-drwx------  4 root   root      3452 2026-12-10 05:56 teesim
+drwx------  4 root   root      3452 2026-12-10 07:16 teesim
 drwxr-xr-x  2 root   root      3452 2026-12-08 15:31 treat_wheel
 
 /data/adb/modules:
 total 54
-drwxr-xr-x 18 root root 3452 1971-12-14 22:29 .
-drwx------ 20 root root 3452 2026-12-10 05:52 ..
-drwxr-xr-x  4 root root 3452 2026-12-10 05:52 TA_utl
-drwxr-xr-x  4 root root 3452 2026-12-06 00:42 brene
-drwxr-xr-x  2 root root 3452 1971-12-14 22:29 cgroup_hide
-drwxr-xr-x  4 root root 3452 1971-12-09 12:25 deviceidchanger
-drwxr-xr-x  2 root root 3452 2026-12-10 05:52 droidspaces
-drwxr-xr-x  8 root root 3452 2026-12-10 03:40 duck-toolbox
-drwxr-xr-x  4 root root 3452 2026-12-04 23:48 fgetpriority
-drwxr-xr-x  4 root root 3452 2026-12-10 05:52 hma_oss_zygisk
-drwxr-xr-x  5 root root 3452 1971-12-14 23:01 nomount
-drwxr-xr-x  4 root root 3452 1971-12-14 21:15 playintegrityfix
-drwxr-xr-x  6 root root 3452 1971-12-13 08:53 rezygisk
-drwxr-xr-x  4 root root 3452 1971-12-10 11:18 rhizome
-drwxr-xr-x  5 root root 3452 1971-12-14 23:01 rkp_mfr_auto
-drwxr-xr-x  4 root root 3452 2026-12-10 03:40 teesim
-drwxr-xr-x  5 root root 3452 1971-12-14 21:15 treat_wheel
-drwxr-xr-x  6 root root 3452 2026-12-10 05:52 zygisk_vector
+drwxr-xr-x 18 root root 3452 1971-12-14 23:44 .
+drwx------ 20 root root 3452 2026-12-10 07:08 ..
+drwxr-xr-x  4 root root 3452 2026-12-10 06:51 TA_utl
+drwxr-xr-x  4 root root 3452 2026-12-10 06:41 brene
+drwxr-xr-x  2 root root 3452 2026-12-10 06:41 cgroup_hide
+drwxr-xr-x  4 root root 3452 2026-12-10 06:45 deviceidchanger
+drwxr-xr-x  2 root root 3452 2026-12-10 06:51 droidspaces
+drwxr-xr-x  8 root root 3452 2026-12-10 06:45 duck-toolbox
+drwxr-xr-x  4 root root 3452 2026-12-10 06:41 fgetpriority
+drwxr-xr-x  4 root root 3452 2026-12-10 06:51 hma_oss_zygisk
+drwxr-xr-x  5 root root 3452 1971-12-15 00:00 nomount
+drwxr-xr-x  4 root root 3452 2026-12-10 06:42 playintegrityfix
+drwxr-xr-x  6 root root 3452 2026-12-10 06:41 rezygisk
+drwxr-xr-x  4 root root 3452 2026-12-10 06:42 rhizome
+drwxr-xr-x  5 root root 3452 2026-12-10 07:07 rkp_mfr_auto
+drwxr-xr-x  4 root root 3452 2026-12-10 06:45 teesim
+drwxr-xr-x  5 root root 3452 2026-12-10 06:45 treat_wheel
+drwxr-xr-x  6 root root 3452 2026-12-10 06:51 zygisk_vector
 /data/adb/modules/duck-toolbox/play-integrity/scripts/post-fs-data.sh:28:# OnePlus
 /data/adb/modules/duck-toolbox/play-integrity/scripts/service.sh:34:# avoid breaking OnePlus display modes/fingerprint scanners
 /data/adb/modules/duck-toolbox/play-integrity/scripts/service.sh:36:# avoid breaking OnePlus/Oppo fingerprint scanners on OOS/ColorOS 12+
@@ -57,7 +57,3 @@ drwxr-xr-x  6 root root 3452 2026-12-10 05:52 zygisk_vector
 /data/adb/modules/playintegrityfix/post-fs-data.sh:34:# OnePlus
 /data/adb/modules/playintegrityfix/service.sh:33:# avoid breaking OnePlus display modes/fingerprint scanners
 /data/adb/modules/playintegrityfix/service.sh:35:# avoid breaking OnePlus/Oppo fingerprint scanners on OOS/ColorOS 12+
-/data/adb/teesim/log/teesim.2.log:7:12-10 04:17:32.883  3582  3582 I TEESimulator: dmn Report: boot device  fp=POCO/sky_p_in/sky:15/AQ3A.240912.001/OS2.0.205.0.VMWINXM:user/release-keys manufacturer=OnePlus model=23076PC4BI
-/data/adb/teesim/log/teesim.2.log:28:12-10 04:17:44.818  3582  3582 I TEESimulator: dmn Harvester: device ids not attested; supplemented from system properties: brand='POCO' device='sky' product='sky_p_in' manufacturer='OnePlus' model='23076PC4BI'
-/data/adb/teesim/log/teesim.3.log:7:12-10 04:06:29.019  3610  3610 I TEESimulator: dmn Report: boot device  fp=POCO/sky_p_in/sky:15/AQ3A.240912.001/OS2.0.205.0.VMWINXM:user/release-keys manufacturer=OnePlus model=23076PC4BI
-/data/adb/teesim/log/teesim.3.log:27:12-10 04:06:38.617  3610  3610 I TEESimulator: dmn Harvester: device ids not attested; supplemented from system properties: brand='POCO' device='sky' product='sky_p_in' manufacturer='OnePlus' model='23076PC4BI'
